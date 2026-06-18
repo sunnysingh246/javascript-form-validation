@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form Validation</title>
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" 
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div id="container">
+    <h1>REGISTER HERE</h1>
+
+    <form id="valform" onsubmit="return formValidation()">
+
+        <div class="input-group">
+            <label>Full Name:</label>
+            <input type="text" 
+            placeholder="Enter Your Name" 
+            id="contact-name"
+            onkeyup="validateName()">
+
+            <span id="name-error"></span>
+        </div>
+
+
+        <div class="input-group">
+            <label>Contact:</label>
+
+            <input type="tel" 
+            placeholder="0000000000"
+            maxlength="10"
+            id="val-ph"
+            onkeyup="validatePhone()">
+
+            <span id="phone-error"></span>
+        </div>
+
+
+        <div class="input-group">
+            <label>Email ID:</label>
+
+            <input type="email"
+            placeholder="example@gmail.com"
+            id="val-mail"
+            onkeyup="validateEmail()">
+
+            <span id="email-error"></span>
+        </div>
+
+
+        <div class="input-group">
+            <label>Your Message:</label>
+
+            <textarea 
+            id="valMsg"
+            placeholder="Give your feedback"
+            onkeyup="validateMessage()">
+            </textarea>
+
+            <span id="msg-error"></span>
+        </div>
+
+
+        <button type="submit" class="ripple-btn">
+            Submit
+        </button>
+
+        <span id="submit-error"></span>
+
+    </form>
+
+</div>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
